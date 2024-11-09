@@ -1,34 +1,34 @@
-*# SUM()
+# SUM()
 > `select SUM(quantity) AS total_quantity FROM Sales;`
 
-*# AVG()
+# AVG()
 * use the same way, calculates the average.
 
-*# COUNT()
+# COUNT()
 * counts the of rows or non-null values in a column.
 
-*# MAX()
+# MAX()
 * finds the maximum value in a column.
 
-*# MIN()
+# MIN()
 * finds the minimum value in a column.
 
-*# GROUP_CONCAT()
+# GROUP_CONCAT()
 * concatenates the values from multiple rows into a single string
 > `SELECT GROUP_CONCAT(price ORDER BY price ASC) AS price_list FROM Sales;`
 
-*# VARIANCE()
+# VARIANCE()
 * calculates the variance of values in a column
 > `SELECT VARIANCE(price) AS price_variance FROM Sales;`
 
-*# STDDEV()
+# STDDEV()
 * calculate the standard deviation of values in a column
 > `select STDDEV(price) from Sales;`
 
-*# BIT_AND(), BIT_OR() and BIT_XOR()
+# BIT_AND(), BIT_OR() and BIT_XOR()
 * performs a bitwise AND/OR and XOR on all values in a column.
 
-*# JSON_ARRAYAGG()
+# JSON_ARRAYAGG()
 
 * Purpose: Aggregates values from multiple rows into a JSON array. Each value becomes an element of the JSON array. Syntax:
 > `JSON_ARRAYAGG(column_name [ORDER BY clause])`
@@ -42,7 +42,7 @@
 1. Aggregating multiple values under a category into a single JSON array for easier API consumption.
 2. Reducing data retrieval complexity by representing related data as an array in one row.
 
-*# JSON_OBJECTAGG()
+# JSON_OBJECTAGG()
 * Purpose: Aggregates rows into a JSON object, where each key-value pair is formed from two columns—one representing the key, the other the value.
 * Syntax:
 > `JSON_OBJECTAGG(key_column, value_column)`
