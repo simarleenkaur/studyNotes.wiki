@@ -1,4 +1,4 @@
-1. SUM()
+### 1. SUM()
 > `select SUM(quantity) AS total_quantity FROM Sales;`
 
 2. AVG()
