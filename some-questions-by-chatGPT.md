@@ -35,7 +35,7 @@ HAVING COUNT(e.employee_id) > 10;`
 > Grouping by department_name, we count the number of employees in each department, then filter using HAVING to only show departments with more than 10 employees.
 
 ### 4. Find duplicate entries in a table
-*Scenario: Suppose we have a users table with id, email, and other user information. Find duplicate email addresses.
+* Scenario: Suppose we have a users table with id, email, and other user information. Find duplicate email addresses.
 
 `SELECT email, COUNT(*) AS count
 FROM users
@@ -46,7 +46,7 @@ HAVING COUNT(*) > 1;`
 > The HAVING clause filters those emails that appear more than once.
 
 ### 5. Find the Nth highest salary
-*Scenario: Given an employees table, find the Nth highest salary (e.g., 3rd highest).
+* Scenario: Given an employees table, find the Nth highest salary (e.g., 3rd highest).
 
 `SELECT DISTINCT salary
 FROM employees
@@ -117,7 +117,7 @@ LIMIT 1;`
 > LIMIT 1 ensures that only the employee with the earliest hire date is returned.
 
 ### 11. Find managers who manage the most employees
-Scenario: Given an employees table with employee_id and manager_id, find the manager who has the most direct reports.
+* Scenario: Given an employees table with employee_id and manager_id, find the manager who has the most direct reports.
 
 `SELECT manager_id, COUNT(employee_id) AS num_reports
 FROM employees
@@ -147,10 +147,10 @@ WHERE e.salary > avg_dept.avg_salary;`
 
 ***
 Practice tips:
-*Understand the data: Before writing the SQL query, ensure you understand the table structure and the relationships between them.
-*Use joins wisely: Ensure you're familiar with the different types of joins and when to use them.
-*Optimize the query: Always try to write efficient queries. Think about how the query scales as the data grows.
-*Prepare for follow-up questions: In interviews, there may be follow-ups asking about performance, indexing, or optimizations.
+* Understand the data: Before writing the SQL query, ensure you understand the table structure and the relationships between them.
+* Use joins wisely: Ensure you're familiar with the different types of joins and when to use them.
+* Optimize the query: Always try to write efficient queries. Think about how the query scales as the data grows.
+* Prepare for follow-up questions: In interviews, there may be follow-ups asking about performance, indexing, or optimizations.
 
 
 
