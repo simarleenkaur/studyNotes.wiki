@@ -21,5 +21,3 @@
 FROM departments
 LEFT JOIN employees ON departments.department_id = employees.department_id
 GROUP BY departments.department_name;`
-
-### 8.
